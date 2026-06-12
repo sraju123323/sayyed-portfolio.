@@ -1,0 +1,124 @@
+{
+  "profile": {
+    "badge": "Web Developer in Training",
+    "name": "Sayyed Sirajuddeen al bukhari",
+    "description": "A commerce graduate who discovered a passion for the digital canvas. Having successfully completed my B.Com, I am channelizing my analytical background into web development—crafting sleek frontend layouts, learning responsive design principles, and engineering interactive web applications.",
+    "details": [
+      {
+        "id": "edu",
+        "label": "Education: B.Com Completed"
+      },
+      {
+        "id": "focus",
+        "label": "Focus: Web Development"
+      },
+      {
+        "id": "status",
+        "label": "Current Status: Studying Frontend"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "id": "milestone-bcom",
+      "quarter": "Q2 2025",
+      "title": "Completed B.Com Degree",
+      "description": "Finished academic requirements in Bachelor of Commerce. Gained solid core knowledge in accountancy, business logic, and analytical problem-solving.",
+      "result": "Successfully graduated. Gained strong analytical skills, financial literacy, and data analysis principles that translate perfectly to coding logic."
+    },
+    {
+      "id": "milestone-foundations",
+      "quarter": "Q3 2025",
+      "title": "Web Development Foundations",
+      "description": "Began studying the core building blocks of the web: semantic HTML5 markup, responsive CSS layout systems (Flexbox and CSS Grid), and Git/GitHub code version control.",
+      "result": "Designed and deployed 5+ clean, responsive templates. Learned professional file structures and repository management workflow."
+    },
+    {
+      "id": "milestone-js",
+      "quarter": "Q4 2025",
+      "title": "DOM Manipulation & JS Logic",
+      "description": "Deep-dived into JavaScript fundamentals: variables, control flow, functions, event handlers, and dynamically updating the Document Object Model (DOM).",
+      "result": "Built interactive web projects (calculators, interactive lists, games) that process dynamic user input, showcasing clean algorithmic logic."
+    }
+  ],
+  "targets": [
+    {
+      "id": "target-fullstack",
+      "badge": "Full Stack",
+      "title": "Master Modern Frameworks",
+      "description": "Advance from static frontend layouts to dynamic web software. Study backend engineering, server environments, databases, and modern JS frameworks.",
+      "milestones": [
+        {
+          "id": "m-react",
+          "label": "Learn React & state management",
+          "value": 30,
+          "checked": true
+        },
+        {
+          "id": "m-backend",
+          "label": "Master Node.js, Express, and REST APIs",
+          "value": 40,
+          "checked": false
+        },
+        {
+          "id": "m-db",
+          "label": "Understand databases (MongoDB/SQL)",
+          "value": 30,
+          "checked": false
+        }
+      ]
+    },
+    {
+      "id": "target-portfolio",
+      "badge": "Projects",
+      "title": "Build Production Apps",
+      "description": "Deploy real-world projects that solve user problems. Focus on responsive, pixel-perfect design combined with clean, optimized business logic code.",
+      "milestones": [
+        {
+          "id": "m-landing",
+          "label": "Design 3 complex frontend apps",
+          "value": 35,
+          "checked": false
+        },
+        {
+          "id": "m-saas",
+          "label": "Build a SaaS app with authentication",
+          "value": 35,
+          "checked": false
+        },
+        {
+          "id": "m-uiux",
+          "label": "Adopt visual design & accessibility rules",
+          "value": 30,
+          "checked": true
+        }
+      ]
+    },
+    {
+      "id": "target-career",
+      "badge": "Career",
+      "title": "Industry Engagement",
+      "description": "Transition into a professional web developer. Gain industrial experience through hands-on roles, developer groups, and remote open-source collaboration.",
+      "milestones": [
+        {
+          "id": "m-open",
+          "label": "Contribute to open-source software",
+          "value": 30,
+          "checked": false
+        },
+        {
+          "id": "m-intern",
+          "label": "Land an internship or developer job",
+          "value": 40,
+          "checked": false
+        },
+        {
+          "id": "m-freelance",
+          "label": "Deliver 2 real-world client freelance projects",
+          "value": 30,
+          "checked": false
+        }
+      ]
+    }
+  ]
+}

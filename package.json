@@ -1,0 +1,10 @@
+{
+  "name": "sayyed-portfolio",
+  "version": "1.0.0",
+  "description": "Sayyed Sirajuddeen Portfolio and Admin Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}

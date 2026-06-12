@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sayyed Sirajuddeen | Portfolio & Roadmap</title>
+  <meta name="description" content="Personal portfolio and roadmap of Sayyed Sirajuddeen, B.Com graduate and web development student. Track completed tasks of 2025 and goals for 2026.">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Ambient background glow elements -->
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+
+  <!-- Navigation Bar -->
+  <header id="site-header">
+    <div class="nav-container">
+      <a href="#hero" class="logo" id="nav-logo">
+        <span>SS.</span>
+      </a>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="#hero" class="nav-link active" id="link-hero">Home</a></li>
+          <li><a href="#timeline-section" class="nav-link" id="link-timeline">2025 Results</a></li>
+          <li><a href="#targets-section" class="nav-link" id="link-targets">2026 Targets</a></li>
+          <li><a href="#contact-section" class="nav-link" id="link-contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag" id="hero-badge">Web Developer in Training</div>
+        <h1 class="title-lg" id="main-heading">
+          Hi, I am <br>
+          <span class="gradient-text" id="hero-name">Sayyed Sirajuddeen</span>
+        </h1>
+        <div class="typewriter-container">
+          <span id="typewriter-text"></span><span class="cursor">|</span>
+        </div>
+        <p class="hero-bio" id="hero-description">
+          <!-- Dynamically Loaded -->
+        </p>
+        <div class="hero-cta">
+          <a href="#targets-section" class="btn btn-primary" id="cta-targets">Explore 2026 Targets</a>
+          <a href="#contact-section" class="btn btn-secondary" id="cta-contact">Let's Connect</a>
+        </div>
+      </div>
+
+      <!-- Right Profile Showcase Card -->
+      <div class="hero-visual">
+        <div class="glowing-circle"></div>
+        <div class="glass-panel profile-card" id="profile-showcase">
+          <div class="avatar-wrapper">
+            <div class="avatar">
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+          </div>
+          <h2 class="profile-name" id="card-profile-name">Sayyed Sirajuddeen</h2>
+          <p class="profile-title" id="card-profile-title">B.Com Graduate & Dev Student</p>
+          
+          <div class="profile-details" id="profile-details-list">
+            <!-- Dynamically Loaded -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2025 Milestones (Completed & Results) -->
+  <section id="timeline-section">
+    <div class="section-header">
+      <div class="hero-tag" style="background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.2); color: var(--accent-emerald);">History</div>
+      <h2 class="title-md">2025 Milestone Completion</h2>
+      <p class="section-subtitle">A review of tasks completed during 2025 and the results achieved so far.</p>
+    </div>
+
+    <!-- Timeline Container -->
+    <div class="timeline-container" id="timeline-container-list">
+      <!-- Dynamically Loaded -->
+    </div>
+  </section>
+
+  <!-- 2026 Targets Board -->
+  <section id="targets-section">
+    <div class="section-header">
+      <div class="hero-tag">Strategy</div>
+      <h2 class="title-md">2026 Targets Board</h2>
+      <p class="section-subtitle">Interactive roadmap showing primary objectives for 2026. Toggle items to see estimated completion progress.</p>
+    </div>
+
+    <div class="targets-grid" id="targets-container-list">
+      <!-- Dynamically Loaded -->
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact-section">
+    <div class="section-header">
+      <div class="hero-tag" style="background: rgba(168, 85, 247, 0.1); border-color: rgba(168, 85, 247, 0.2); color: var(--accent-purple);">Connect</div>
+      <h2 class="title-md">Start a Conversation</h2>
+      <p class="section-subtitle">Have a project in mind, an internship opportunity, or just want to say hi? Shoot me a message!</p>
+    </div>
+
+    <div class="contact-container">
+      <div class="glass-panel contact-card" id="contact-details">
+        
+        <form class="contact-form" id="form-contact">
+          <div class="form-group">
+            <label for="input-name">Your Name</label>
+            <input type="text" id="input-name" class="form-input" placeholder="Sayyed Sirajuddeen" required>
+          </div>
+          <div class="form-group">
+            <label for="input-email">Your Email</label>
+            <input type="email" id="input-email" class="form-input" placeholder="sayyed@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="input-message">Message</label>
+            <textarea id="input-message" class="form-input" placeholder="Let's build something awesome..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="btn-submit">Send Message</button>
+          <div id="form-status" style="margin-top: 1rem; display: none; font-weight: 600; text-align: center;"></div>
+        </form>
+
+        <div class="contact-links">
+          <a href="mailto:sraaaju@example.com" class="contact-btn" id="contact-mail">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            Email Me
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-btn" id="contact-github">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+            GitHub
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-btn" id="contact-linkedin">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="site-footer">
+    <div class="footer-content">
+      <a href="#hero" class="footer-logo" id="footer-logo-link">
+        <span>SS.</span>
+      </a>
+      <p class="footer-text">
+        © 2026 Sayyed Sirajuddeen. Designed & Built with <span class="footer-heart">❤</span>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
